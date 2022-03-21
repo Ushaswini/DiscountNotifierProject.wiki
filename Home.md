@@ -32,7 +32,13 @@ They provide businesses with the ability to make transmit relevant, targeted inf
 
 **Swagger documentation for APIs available - https://discountnotifierapi.azurewebsites.net/swagger/index.html**
 
-**Demo can viwed here - https://github.com/Ushaswini/DiscountNotifierProject/blob/main/Demo.mov**
+**API Project Source code - https://github.com/Ushaswini/DiscountNotifierProject/tree/main/DiscountNotifierAPI**
+
+**Android App Source code - https://github.com/Ushaswini/DiscountNotifierProject/tree/main/App/BeaconIdentifierApp**
+
+**App in action - https://user-images.githubusercontent.com/17604455/159282065-1d72809f-3325-49a5-bfe3-fb9e4a793f62.mov**
+
+**Demo can be viewed here - https://github.com/Ushaswini/DiscountNotifierProject/blob/main/Demo.mov**
 
 | Test case| Output |
 | ------ | ------ |
