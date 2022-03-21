@@ -27,6 +27,7 @@ They provide businesses with the ability to make transmit relevant, targeted inf
 * Beacon Simulator app to simulate beacons - To simulate beacons (Source https://apps.apple.com/us/app/beacon-simulator/id1380778696)
 * Xamarin.Android - A native app
 * GitHub - For source control and documentation
+* Visual Studio for Mac
 
 ## Output:
 
