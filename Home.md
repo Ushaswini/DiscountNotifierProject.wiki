@@ -21,11 +21,11 @@ They provide businesses with the ability to make transmit relevant, targeted inf
 
 ## Materials Used:
 
-* Web API Core 
-* Swagger 
-* Xamarin.Android
-* Estimote SDK
-* Beacon Simulator app to simulate beacons
+* ASP.NET Core to develop Web APIs which are hosted in Azure
+* Swashbuckle - an OpenAPI implementation to create documentation (Source - https://github.com/domaindrivendev/Swashbuckle.AspNetCore) 
+* Estimote SDK - To establish communication with Beacons (Source - https://github.com/xamarin/XamarinComponents/tree/main/XPlat/Estimote/Android)
+* Beacon Simulator app to simulate beacons - To simulate beacons (Source https://apps.apple.com/us/app/beacon-simulator/id1380778696)
+* Xamarin.Android - A native app
 
 ## Output:
 
