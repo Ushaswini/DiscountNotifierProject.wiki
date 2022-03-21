@@ -53,7 +53,6 @@ They provide businesses with the ability to make transmit relevant, targeted inf
 - Ability of a user to mark a region favorite
 - A push notification to the user when a new deal is published in that favorite region
 - Ability to filter and sort the deals
--
 
 
 
