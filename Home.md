@@ -55,6 +55,14 @@ They provide businesses with the ability to make transmit relevant, targeted inf
 - A push notification to the user when a new deal is published in that favorite region
 - Ability to filter and sort the deals
 
+## References:
+
+- https://www.marketing-schools.org/types-of-marketing/proximity-marketing/
+- https://docs.microsoft.com/en-us/learn/modules/build-web-api-aspnet-core/
+- https://www.shopify.com/retail/the-ultimate-guide-to-using-beacon-technology-for-retail-stores
+
+
+
 
 
 
